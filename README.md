@@ -12,7 +12,7 @@ For this exercise, you  will need:
 - access to Google Earth Engine, and
 - an active internet connection.
 
-The [next section](#Preparations) guides through the account setup which takes about 15 minutes. Please complete all 4 tasks in [Preparations](#Preparations) before 15.12.2025.
+The [next section](#Preparations) guides through the account setup which takes about 15 minutes. Please complete all 4 tasks in [Preparations](#Preparations) before 14.12.2026.
 
 
 ## Preparations 
