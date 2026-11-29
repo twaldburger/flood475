@@ -22,7 +22,7 @@ The [next section](#Preparations) guides through the account setup which takes a
     - If not, please visit [this Google support page](https://support.google.com/accounts/answer/27441?hl=en) and follow the instructions to create a new  account.
 
 1. Sign up for Google Earth Engine  
-    - Feel free to use your existing GEE projcet if you already have one.
+    - Feel free to use your existing GEE project if you already have one.
     - If not, please follow the steps described [here](https://developers.google.com/earth-engine/guides/access#get_access_to_earth_engine) and register a non-commercial GEE project.
 
 1. Sign in to Google Colab  
