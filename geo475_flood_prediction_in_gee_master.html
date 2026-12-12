@@ -8007,7 +8007,7 @@ Load datasets with predictive power and calculate derivatives from raw elevation
 <div class="highlight hl-python"><pre><span></span><span class="c1">## Load the global digital elevation model (DEM)</span>
 <span class="c1">## Mosaic the collection to a single image and force the 30m scale</span>
 <span class="c1">## Fixing the projection after mosaicking ensures correct slope calculation</span>
-<span class="n">dem</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'COPERNICUS/DEM/GLO30'</span><span class="p">)</span> \
+<span class="n">dem</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'COPERNICUS/DEM/GLO30_2024_1'</span><span class="p">)</span> \
     <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'DEM'</span><span class="p">)</span>
 <span class="n">proj</span> <span class="o">=</span> <span class="n">dem</span><span class="o">.</span><span class="n">first</span><span class="p">()</span><span class="o">.</span><span class="n">projection</span><span class="p">()</span>
 <span class="n">dem</span> <span class="o">=</span> <span class="n">dem</span><span class="o">.</span><span class="n">mosaic</span><span class="p">()</span><span class="o">.</span><span class="n">setDefaultProjection</span><span class="p">(</span><span class="n">proj</span><span class="p">)</span>
