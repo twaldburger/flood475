@@ -22,7 +22,7 @@ PHASES = [
      ["Satellite Embeddings\n(annual, 10 m)", "Swap the\npredictors", "Repeat the\npipeline"]),
 ]
 
-TOP, BOTTOM, GAP = 88.0, 2.0, 2.4
+TOP, BOTTOM, GAP = 92.0, 2.0, 2.4
 BANDS = len(PHASES)
 BAND_H = (TOP - BOTTOM - GAP * (BANDS - 1)) / BANDS
 BOX_H = BAND_H - 4.4
@@ -64,11 +64,8 @@ for i, (label, colour, steps) in enumerate(PHASES):
                                      arrowstyle="-|>", mutation_scale=15,
                                      color=GREY, linewidth=1.4, zorder=2))
 
-ax.text(2.5, 97.2, "From flood observations to a flood-susceptibility map",
+ax.text(2.5, 98.0, "From flood observations to a flood-susceptibility map",
         fontsize=17, weight="bold", color=INK)
-ax.text(2.5, 93.2, "Phase by phase, left to right. Every data product is a Google Earth Engine asset - "
-                   "nothing is downloaded; each step is one or more cells below.",
-        fontsize=10.5, color=GREY)
 fig.subplots_adjust(left=0.01, right=0.99, top=0.99, bottom=0.01)
 fig.savefig(pathlib.Path(__file__).with_suffix(".png"), dpi=200, facecolor="white")
 print("ok")
